@@ -1,0 +1,4 @@
+- [x] Track 1 core curriculum topics reviewed
+- [ ] Track 2 coding and mock drills started
+- [ ] Track 3 resume and portfolio updated
+- [ ] Weekly mock interview slot confirmed
